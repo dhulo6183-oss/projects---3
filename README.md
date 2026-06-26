@@ -12,9 +12,7 @@
 
 ---
 
-## 📽️ Demo
 
-> 📹 Full walkthrough video → [Watch E-commerce_dashboard.mp4](https://drive.google.com/file/d/1uSBIVaIbYiJ86_VbdcFw7TR6Ynwke9Tg/view?usp=sharing)
 
 ---
 
