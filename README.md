@@ -37,21 +37,18 @@ This end-to-end Power BI project analyzes **Olist** — Brazil's largest e-comme
 ## 📊 Dashboard Pages
 
 ### Page 1 — Sales Overview
-![Sales Overview](Screenshots/Page1.png)
 
 > KPI cards, monthly order trend (2016–2018), order distribution map across Brazilian states, and top 10 product categories by revenue. Includes slicers for Order Status, Year, and Product Category.
 
 ---
 
 ### Page 2 — Geographic Distribution
-![Geographic Analysis](Screenshots/Page2.png)
 
 > Customer order concentration by state on an interactive map, top 10 seller cities by revenue, and revenue breakdown by seller state. SP (São Paulo) dominates both customer demand and seller supply.
 
 ---
 
 ### Page 3 — Payments & Customer Satisfaction
-![Payments & Reviews](Screenshots/Page3.png)
 
 > Payment type mix (credit card = 78.34%), payment value by type and year matrix, and average review score ranked across all product categories.
 
@@ -142,7 +139,7 @@ This table connects to `DimOrders[order_purchase_timestamp]` enabling Year/Quart
 
 ## 🗃️ Data Model (Star Schema)
 
-![Model View](Screenshots/ModelView.png)
+
 
 ### Relationships
 
@@ -220,13 +217,13 @@ E-commerce_Sales_Dashboard_Power_BI/
 4. If prompted, update the data source path to your local `/data` folder
 5. Click **Refresh** — all 8 tables load automatically
 
-> **Requirement:** Power BI Desktop (free) — [Download here](https://powerbi.microsoft.com/desktop/)
+> **Requirement:** Power BI Desktop (free) 
 
 ---
 
 ## 👤 Author
 
-**Harshal Vora**
+**dhruv prajapati**
 Data Analytics Enthusiast
 
 [![GitHub](https://img.shields.io/badge/GitHub-HarshalVora86-181717?style=flat&logo=github)](https://github.com/HarshalVora86)
